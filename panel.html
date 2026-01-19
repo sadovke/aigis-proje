@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AIGIS - Panel</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet" />
+  <style>
+    :root{
+      --bg0:#05081a; --bg2:#0d1b3d;
+      --text:#eef3ff; --muted:#cbd6ff;
+      --accent:#00bfff; --accent2:#2b7cff;
+      --shadow: 0 18px 50px rgba(0,0,0,.45);
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{
+      font-family:'Inter',sans-serif;
+      color:var(--text);
+      background:
+        radial-gradient(1200px 600px at 20% 10%, rgba(0,191,255,.15), transparent 60%),
+        radial-gradient(900px 700px at 80% 20%, rgba(43,124,255,.18), transparent 55%),
+        linear-gradient(120deg, var(--bg0), var(--bg2));
+      min-height:100vh;
+      padding: 28px;
+    }
+    .top{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:12px;
+      margin-bottom: 18px;
+    }
+    h1{
+      font-size: 1.8rem;
+      font-weight: 800;
+      color: var(--text);
+    }
+    a{
+      color: var(--text);
+      text-decoration:none;
+      font-weight:800;
+      padding: 10px 14px;
+      border-radius: 12px;
+      background: rgba(255,255,255,.06);
+      border:1px solid rgba(255,255,255,.12);
+      transition:.2s;
+    }
+    a:hover{border-color: rgba(0,191,255,.5); transform: translateY(-1px)}
+    .box{
+      background: rgba(255,255,255,.06);
+      border:1px solid rgba(255,255,255,.10);
+      border-radius: 18px;
+      box-shadow: var(--shadow);
+      padding: 18px;
+    }
+    p{color: var(--muted); line-height: 1.9}
+    .grid{
+      display:grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      margin-top: 14px;
+    }
+    .card{
+      padding: 14px;
+      border-radius: 16px;
+      background: rgba(255,255,255,.05);
+      border:1px solid rgba(255,255,255,.10);
+    }
+    .card b{color: var(--accent); display:block; margin-bottom: 6px}
+    .card span{color: rgba(238,243,255,.9); line-height: 1.6; display:block}
+    @media(max-width:700px){
+      .grid{grid-template-columns: 1fr}
+    }
+  </style>
+</head>
+<body>
+  <div class="top">
+    <h1>AIGIS Yönetim Paneli (Demo)</h1>
+    <a href="yonetim.html">Geri</a>
+  </div>
+
+  <div class="box">
+    <p>
+      Burası “panel” sayfası. İstersen buraya giriş ekranı, tablo/listeler, ihlal kayıtları,
+      grafikler ve canlı kamera alanı ekleyebiliriz.
+    </p>
+
+    <div class="grid">
+      <div class="card">
+        <b>📌 Son İhlaller</b>
+        <span>Son 24 saat içinde kaydedilen ihlaller listesi.</span>
+      </div>
+      <div class="card">
+        <b>📈 Trend Analizi</b>
+        <span>Haftalık/aylık ihlal değişimi ve yoğun bölgeler.</span>
+      </div>
+      <div class="card">
+        <b>🧾 Raporlar</b>
+        <span>PDF/Excel çıktıları ve arşiv raporları.</span>
+      </div>
+      <div class="card">
+        <b>🔎 Filtreleme</b>
+        <span>Tarih, saha, ihlal türü ve personel bazlı arama.</span>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
